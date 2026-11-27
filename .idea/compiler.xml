@@ -6,13 +6,21 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+<<<<<<< HEAD
         <module name="crudDtoApp" />
+=======
+        <module name="app" />
+>>>>>>> 57c62ebb49849494bbd94e278cafe94cc41b60a6
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+<<<<<<< HEAD
       <module name="crudDtoApp" options="-parameters" />
+=======
+      <module name="app" options="-parameters" />
+>>>>>>> 57c62ebb49849494bbd94e278cafe94cc41b60a6
     </option>
   </component>
 </project>

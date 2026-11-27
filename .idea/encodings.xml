@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Encoding">
+<<<<<<< HEAD
     <file url="file://$PROJECT_DIR$/crudDtoApp/src/main/java" charset="UTF-8" />
+=======
+    <file url="file://$PROJECT_DIR$/app/src/main/java" charset="UTF-8" />
+>>>>>>> 57c62ebb49849494bbd94e278cafe94cc41b60a6
   </component>
 </project>

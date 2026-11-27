@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/.idea/crudDtoApp.iml" filepath="$PROJECT_DIR$/.idea/crudDtoApp.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/.idea/crudApp.iml" filepath="$PROJECT_DIR$/.idea/crudApp.iml" />
+>>>>>>> 57c62ebb49849494bbd94e278cafe94cc41b60a6
     </modules>
   </component>
 </project>
