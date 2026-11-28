@@ -12,14 +12,17 @@ import java.util.Optional;
 @RestController
 @RequestMapping("/api/student")
 public class StudentController {
+
     StudentService studentService;
 
     public StudentController(StudentService studentService){
         this.studentService=studentService;
     }
+
     //create
     @PostMapping("/create")
     public ResponseEntity<Student> createStudent(@RequestBody Student studentReq ){
+        studentReq.setDeleted(false);
         Student studentResp= studentService.createStudent(studentReq);
         return ResponseEntity.ok(studentResp);
     }
@@ -49,7 +52,13 @@ public class StudentController {
     }
 
     //soft delete
-
+    @PatchMapping("{id}")
+    public ResponseEntity<Void> softDelete(@PathVariable Long id){
+        studentService.softDelete(id);
+        return ResponseEntity
+                .status(HttpStatus.NO_CONTENT)
+                .build();
+    }
 
 
 }

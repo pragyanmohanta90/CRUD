@@ -9,7 +9,8 @@ import java.time.LocalDateTime;
 
 @Entity
 public class Student {
-    String name    String email;
+    String name;
+    String email;
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     Long id;
